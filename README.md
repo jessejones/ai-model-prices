@@ -4,8 +4,8 @@ Daily-updated AI model API prices across OpenAI, Anthropic, Google Gemini, DeepS
 
 **AI model API pricing** for LLMs, reasoning models, and other hosted AI models. Compare input, output, and cached-token costs across providers, with free machine-readable **JSON and CSV** downloads. This catalog is generated automatically from the latest collected pricing data.
 
-**4,246 model offerings** · **169 providers** · **2,677 distinct model names**  
-**Prices:** USD per 1 million tokens · **Catalog generated:** 2026-11-28 15:29 UTC
+**4,245 model offerings** · **169 providers** · **2,676 distinct model names**  
+**Prices:** USD per 1 million tokens · **Catalog generated:** 2026-11-29 15:31 UTC
 
 [**Download JSON**](prices.json) · [**Download CSV**](prices.csv) · [**Browse providers**](#providers)
 
@@ -54,7 +54,7 @@ Browse the complete pricing tables for **169 providers**. Provider names are nor
 | [liquid](#liquid) (3) | [llamagate](#llamagate) (16) | [mancer](#mancer) (1) |
 | [meta](#meta) (12) | [meta-llama](#meta-llama) (7) | [microsoft](#microsoft) (1) |
 | [microsoft_365_copilot](#microsoft_365_copilot) (1) | [minimax](#minimax) (11) | [mistral](#mistral) (79) |
-| [moondream](#moondream) (2) | [moonshotai](#moonshotai) (23) | [morph](#morph) (12) |
+| [moondream](#moondream) (2) | [moonshotai](#moonshotai) (22) | [morph](#morph) (12) |
 | [motif-technologies](#motif-technologies) (1) | [nace](#nace) (6) | [nebius](#nebius) (67) |
 | [nex-agi](#nex-agi) (3) | [nlp_cloud](#nlp_cloud) (2) | [nousresearch](#nousresearch) (1) |
 | [novita](#novita) (134) | [nscale](#nscale) (14) | [nvidia](#nvidia) (10) |
@@ -2908,14 +2908,13 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 
 | Model | Input | Output | Cached input | Context |
 | --- | ---: | ---: | ---: | ---: |
-| kimi k2 0711 | $0.57 | $2.30 | — | 131.07K |
 | kimi k2 0905 | $0.60 | $2.50 | — | 262.14K |
 | kimi k2.5 | $0.60 | $3.00 | — | 262.14K |
 | kimi k2.6 | $0.65 | $3.41 | $0.15 | 262.14K |
 | kimi k2.7 code | $0.60 | $3.00 | $0.12 | 262.14K |
 | kimi k3 | $0.19 | $16.00 | $0.18 | 1.05M |
 | kimi k3 (batch) | $2.28 | $11.40 | $0.23 | 1.05M |
-| kimi k3.1 pro | $0.24 | $8.40 | $0.20 | 1.05M |
+| kimi k3.1 pro | $0.25 | $8.80 | $0.18 | 1.05M |
 | kimi k3.1 pro (batch) | $0.37 | $5.58 | $0.10 | 1.05M |
 | kimi latest | $0.15 | $12.29 | $0.14 | 1.05M |
 | kimi-k2.5 | $0.60 | $3.00 | $0.10 | 262.14K |
@@ -3224,7 +3223,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | nemotron 3 nano 30b a3b | $0.06 | $0.24 | $0.01 | 262.14K |
 | nemotron 3 nano omni (free) | $0.00 | $0.00 | — | 256K |
 | nemotron 3 super | $0.08 | $0.40 | — | 262.14K |
-| nemotron 3 ultra | $0.50 | $2.20 | $0.10 | 262.14K |
+| nemotron 3 ultra | $0.50 | $2.15 | $0.10 | 262.14K |
 | nemotron 3 ultra (free) | $0.00 | $0.00 | — | 1M |
 | nemotron 3.5 content safety | $0.20 | $0.20 | — | 131.07K |
 | nemotron 3.5 lightning | $0.05 | $0.20 | $0.01 | 1.05M |
@@ -3509,7 +3508,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | gpt-image-2.5-sunburst-2026-09-08 | $5.00 | — | $1.25 | — |
 | gpt-image-2.6-flare | $5.00 | — | $1.25 | — |
 | gpt-image-2.6-sunburst | $5.00 | — | $1.25 | — |
-| gpt-oss-20b | $0.03 | $0.13 | $0.03 | 131.07K |
+| gpt-oss-20b | $0.08 | $0.30 | $0.04 | 131.07K |
 | gpt-oss-20b (batch) | $0.02 | $0.11 | — | 131.07K |
 | gpt-oss-120b | $0.05 | $0.25 | $0.05 | 131.07K |
 | gpt-oss-120b (batch) | $0.03 | $0.14 | — | 131.07K |
@@ -3875,7 +3874,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | qwen3.5 397b a17b | $0.50 | $3.60 | $0.30 | 262.14K |
 | qwen3.5 plus 2026-02-15 | $0.26 | $1.56 | — | 1M |
 | qwen3.5 plus 2026-04-20 | $0.30 | $1.80 | — | 1M |
-| qwen3.5-9b | $0.08 | $0.12 | $0.08 | 262.14K |
+| qwen3.5-9b | $0.08 | $0.11 | $0.07 | 262.14K |
 | qwen3.5-27b | $0.26 | $2.60 | — | 262.14K |
 | qwen3.5-35b-a3b | $0.14 | $1.00 | $0.05 | 262.14K |
 | qwen3.5-122b-a10b | $0.26 | $2.08 | — | 262.14K |
@@ -5153,7 +5152,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | z.ai: glm 5 | $1.00 | $3.20 | $0.20 | 204.8K |
 | z.ai: glm 5 turbo | $1.20 | $4.00 | $0.24 | 202.75K |
 | z.ai: glm 5.1 | $1.40 | $4.40 | $0.26 | 204.8K |
-| z.ai: glm 5.2 | $0.62 | $2.42 | $0.14 | 1.05M |
+| z.ai: glm 5.2 | $0.007 | $6.80 | $0.006 | 1.05M |
 | z.ai: glm 5.2 (batch) | $0.32 | $0.99 | $0.11 | 1.05M |
 | z.ai: glm 5.3 | $0.07 | $1.40 | $0.07 | 1.05M |
 | z.ai: glm 5.3 (batch) | $0.28 | $1.25 | $0.06 | 1.05M |
