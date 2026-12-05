@@ -4,8 +4,8 @@ Daily-updated AI model API prices across OpenAI, Anthropic, Google Gemini, DeepS
 
 **AI model API pricing** for LLMs, reasoning models, and other hosted AI models. Compare input, output, and cached-token costs across providers, with free machine-readable **JSON and CSV** downloads. This catalog is generated automatically from the latest collected pricing data.
 
-**4,295 model offerings** · **169 providers** · **2,701 distinct model names**  
-**Prices:** USD per 1 million tokens · **Catalog generated:** 2026-12-04 14:48 UTC
+**4,293 model offerings** · **167 providers** · **2,699 distinct model names**  
+**Prices:** USD per 1 million tokens · **Catalog generated:** 2026-12-05 15:35 UTC
 
 [**Download JSON**](prices.json) · [**Download CSV**](prices.csv) · [**Browse providers**](#providers)
 
@@ -22,70 +22,69 @@ curl -L -o prices.csv https://raw.githubusercontent.com/jessejones/ai-model-pric
 
 ## Providers
 
-Browse the complete pricing tables for **169 providers**. Provider names are normalized for easier discovery; different billing platforms may remain separate.
+Browse the complete pricing tables for **167 providers**. Provider names are normalized for easier discovery; different billing platforms may remain separate.
 
 <details>
-<summary>View provider index (169)</summary>
+<summary>View provider index (167)</summary>
 
 | Provider | Provider | Provider |
 | --- | --- | --- |
 | [abliteration](#abliteration) (4) | [ai21](#ai21) (12) | [aiand](#aiand) (17) |
 | [aihubmix](#aihubmix) (72) | [aion-labs](#aion-labs) (6) | [amazon](#amazon) (6) |
-| [amazon_nova](#amazon_nova) (4) | [anthracite-org](#anthracite-org) (1) | [anthropic](#anthropic) (35) |
-| [anyscale](#anyscale) (12) | [azure](#azure) (134) | [azure_ai](#azure_ai) (142) |
-| [azure_text](#azure_text) (3) | [baidu](#baidu) (2) | [baseten](#baseten) (39) |
-| [bedrock](#bedrock) (135) | [bedrock_converse](#bedrock_converse) (275) | [bedrock_mantle](#bedrock_mantle) (71) |
-| [bespoke](#bespoke) (3) | [bigmodel](#bigmodel) (3) | [bytedance](#bytedance) (1) |
-| [bytedance-seed](#bytedance-seed) (3) | [cerebras](#cerebras) (8) | [clf_ai_gateway](#clf_ai_gateway) (10) |
-| [cloudflare](#cloudflare) (35) | [codestral](#codestral) (2) | [cognition](#cognition) (3) |
-| [cognitivecomputations](#cognitivecomputations) (1) | [cohere](#cohere) (31) | [coralbricks](#coralbricks) (6) |
-| [crusoe](#crusoe) (7) | [darkbloom](#darkbloom) (2) | [dashscope](#dashscope) (29) |
-| [databricks](#databricks) (96) | [deepinfra](#deepinfra) (140) | [deepseek](#deepseek) (27) |
-| [elorian](#elorian) (1) | [empiriolabs](#empiriolabs) (96) | [eu_jev](#eu_jev) (2) |
-| [fal_ai](#fal_ai) (6) | [fireworks_ai](#fireworks_ai) (327) | [fireworks_ai-embedding-models](#fireworks_ai-embedding-models) (7) |
-| [friendliai](#friendliai) (5) | [gemini](#gemini) (72) | [gigachat](#gigachat) (7) |
-| [github_copilot](#github_copilot) (41) | [gmi](#gmi) (123) | [google](#google) (52) |
-| [gradient_ai](#gradient_ai) (10) | [groq](#groq) (6) | [gryphe](#gryphe) (1) |
-| [hostinger_router](#hostinger_router) (4) | [huawei_maas](#huawei_maas) (4) | [hyperbolic](#hyperbolic) (16) |
-| [ibm-granite](#ibm-granite) (1) | [inception](#inception) (2) | [inclusionai](#inclusionai) (5) |
-| [inference-net](#inference-net) (2) | [inferenceapis](#inferenceapis) (28) | [jina_ai](#jina_ai) (10) |
-| [kt](#kt) (1) | [kyma](#kyma) (83) | [lambda_ai](#lambda_ai) (20) |
-| [laya](#laya) (3) | [lemonade](#lemonade) (5) | [libertai](#libertai) (12) |
-| [liquid](#liquid) (3) | [llamagate](#llamagate) (16) | [lyceum](#lyceum) (14) |
-| [mancer](#mancer) (1) | [meta](#meta) (12) | [meta-llama](#meta-llama) (7) |
-| [microsoft](#microsoft) (1) | [microsoft_365_copilot](#microsoft_365_copilot) (1) | [minimax](#minimax) (12) |
-| [mistral](#mistral) (81) | [moonshotai](#moonshotai) (22) | [morph](#morph) (12) |
-| [motif-technologies](#motif-technologies) (1) | [nace](#nace) (6) | [nebius](#nebius) (69) |
-| [nlp_cloud](#nlp_cloud) (2) | [nousresearch](#nousresearch) (1) | [novita](#novita) (134) |
-| [nscale](#nscale) (14) | [nvidia](#nvidia) (9) | [nvidia_nim](#nvidia_nim) (2) |
-| [oci](#oci) (50) | [ollama](#ollama) (29) | [openai](#openai) (214) |
-| [opencode_go](#opencode_go) (30) | [openinfer](#openinfer) (3) | [openrouter](#openrouter) (22) |
-| [ovhcloud](#ovhcloud) (15) | [parallel_ai](#parallel_ai) (1) | [particle-ai](#particle-ai) (2) |
-| [perceptron](#perceptron) (2) | [perplexity](#perplexity) (97) | [perplexity_orchestrator](#perplexity_orchestrator) (49) |
-| [pinstripes](#pinstripes) (6) | [prism](#prism) (2) | [prism-ml](#prism-ml) (2) |
-| [publicai](#publicai) (9) | [qwen](#qwen) (43) | [qwen_ai_platform](#qwen_ai_platform) (27) |
-| [qwencloud](#qwencloud) (25) | [radixark](#radixark) (1) | [recursive](#recursive) (1) |
-| [reflection](#reflection) (1) | [refuseless](#refuseless) (5) | [rekaai](#rekaai) (2) |
-| [relace](#relace) (2) | [replicate](#replicate) (96) | [resetdata](#resetdata) (5) |
-| [ricursiveai](#ricursiveai) (1) | [sagemaker](#sagemaker) (6) | [sail](#sail) (12) |
-| [sakana](#sakana) (3) | [sambanova](#sambanova) (8) | [sao10k](#sao10k) (1) |
-| [sarvam](#sarvam) (8) | [scaledown](#scaledown) (6) | [scaleway](#scaleway) (15) |
-| [scx-ai](#scx-ai) (6) | [snowflake](#snowflake) (33) | [stepfun](#stepfun) (2) |
-| [strands_decider](#strands_decider) (1) | [streamlake](#streamlake) (26) | [tencent](#tencent) (20) |
-| [tensormesh](#tensormesh) (10) | [text-completion-codestral](#text-completion-codestral) (2) | [text-completion-inception](#text-completion-inception) (1) |
-| [text-completion-openai](#text-completion-openai) (6) | [thedrummer](#thedrummer) (3) | [thinkingmachines](#thinkingmachines) (5) |
-| [tngtech](#tngtech) (1) | [together_ai](#together_ai) (87) | [typesafe](#typesafe) (4) |
-| [undi95](#undi95) (1) | [upstage](#upstage) (3) | [v0](#v0) (3) |
-| [vercel_ai_gateway](#vercel_ai_gateway) (101) | [vertex_ai](#vertex_ai) (60) | [vertex_ai-ai21_models](#vertex_ai-ai21_models) (5) |
-| [vertex_ai-anthropic_models](#vertex_ai-anthropic_models) (40) | [vertex_ai-deepseek_models](#vertex_ai-deepseek_models) (5) | [vertex_ai-embedding-models](#vertex_ai-embedding-models) (10) |
-| [vertex_ai-language-models](#vertex_ai-language-models) (32) | [vertex_ai-llama_models](#vertex_ai-llama_models) (12) | [vertex_ai-minimax_models](#vertex_ai-minimax_models) (1) |
-| [vertex_ai-mistral_models](#vertex_ai-mistral_models) (15) | [vertex_ai-moonshot_models](#vertex_ai-moonshot_models) (1) | [vertex_ai-openai_models](#vertex_ai-openai_models) (3) |
-| [vertex_ai-qwen_models](#vertex_ai-qwen_models) (4) | [vertex_ai-text-models](#vertex_ai-text-models) (2) | [vertex_ai-zai_models](#vertex_ai-zai_models) (3) |
-| [vispark](#vispark) (3) | [volcengine](#volcengine) (12) | [voyage](#voyage) (31) |
-| [wally](#wally) (10) | [wandb](#wandb) (34) | [watsonx](#watsonx) (30) |
-| [writer](#writer) (1) | [xai](#xai) (55) | [xiaomi](#xiaomi) (4) |
-| [xiaomi_mimo](#xiaomi_mimo) (2) | [zai](#zai) (41) | [zerogpu](#zerogpu) (13) |
-| [~recursive](#recursive) (1) |  |  |
+| [amazon_nova](#amazon_nova) (4) | [anthropic](#anthropic) (35) | [anyscale](#anyscale) (12) |
+| [azure](#azure) (134) | [azure_ai](#azure_ai) (142) | [azure_text](#azure_text) (3) |
+| [baidu](#baidu) (2) | [baseten](#baseten) (39) | [bedrock](#bedrock) (135) |
+| [bedrock_converse](#bedrock_converse) (275) | [bedrock_mantle](#bedrock_mantle) (71) | [bespoke](#bespoke) (3) |
+| [bigmodel](#bigmodel) (3) | [bytedance](#bytedance) (1) | [bytedance-seed](#bytedance-seed) (3) |
+| [cerebras](#cerebras) (8) | [clf_ai_gateway](#clf_ai_gateway) (10) | [cloudflare](#cloudflare) (35) |
+| [codestral](#codestral) (2) | [cognition](#cognition) (3) | [cognitivecomputations](#cognitivecomputations) (1) |
+| [cohere](#cohere) (31) | [coralbricks](#coralbricks) (6) | [crusoe](#crusoe) (7) |
+| [darkbloom](#darkbloom) (2) | [dashscope](#dashscope) (29) | [databricks](#databricks) (96) |
+| [deepinfra](#deepinfra) (140) | [deepseek](#deepseek) (27) | [elorian](#elorian) (1) |
+| [empiriolabs](#empiriolabs) (96) | [eu_jev](#eu_jev) (2) | [fal_ai](#fal_ai) (6) |
+| [fireworks_ai](#fireworks_ai) (327) | [fireworks_ai-embedding-models](#fireworks_ai-embedding-models) (7) | [friendliai](#friendliai) (5) |
+| [gemini](#gemini) (72) | [gigachat](#gigachat) (7) | [github_copilot](#github_copilot) (41) |
+| [gmi](#gmi) (123) | [google](#google) (52) | [gradient_ai](#gradient_ai) (10) |
+| [groq](#groq) (6) | [gryphe](#gryphe) (1) | [hostinger_router](#hostinger_router) (4) |
+| [huawei_maas](#huawei_maas) (4) | [hyperbolic](#hyperbolic) (16) | [ibm-granite](#ibm-granite) (1) |
+| [inception](#inception) (2) | [inclusionai](#inclusionai) (5) | [inference-net](#inference-net) (2) |
+| [inferenceapis](#inferenceapis) (28) | [jina_ai](#jina_ai) (10) | [kt](#kt) (1) |
+| [kyma](#kyma) (83) | [lambda_ai](#lambda_ai) (20) | [laya](#laya) (3) |
+| [lemonade](#lemonade) (5) | [libertai](#libertai) (12) | [liquid](#liquid) (3) |
+| [llamagate](#llamagate) (16) | [lyceum](#lyceum) (14) | [meta](#meta) (12) |
+| [meta-llama](#meta-llama) (7) | [microsoft](#microsoft) (1) | [microsoft_365_copilot](#microsoft_365_copilot) (1) |
+| [minimax](#minimax) (12) | [mistral](#mistral) (81) | [moonshotai](#moonshotai) (22) |
+| [morph](#morph) (12) | [motif-technologies](#motif-technologies) (1) | [nace](#nace) (6) |
+| [nebius](#nebius) (69) | [nlp_cloud](#nlp_cloud) (2) | [nousresearch](#nousresearch) (1) |
+| [novita](#novita) (134) | [nscale](#nscale) (14) | [nvidia](#nvidia) (9) |
+| [nvidia_nim](#nvidia_nim) (2) | [oci](#oci) (50) | [ollama](#ollama) (29) |
+| [openai](#openai) (214) | [opencode_go](#opencode_go) (30) | [openinfer](#openinfer) (3) |
+| [openrouter](#openrouter) (22) | [ovhcloud](#ovhcloud) (15) | [parallel_ai](#parallel_ai) (1) |
+| [particle-ai](#particle-ai) (2) | [perceptron](#perceptron) (2) | [perplexity](#perplexity) (97) |
+| [perplexity_orchestrator](#perplexity_orchestrator) (49) | [pinstripes](#pinstripes) (6) | [prism](#prism) (2) |
+| [prism-ml](#prism-ml) (2) | [publicai](#publicai) (9) | [qwen](#qwen) (43) |
+| [qwen_ai_platform](#qwen_ai_platform) (27) | [qwencloud](#qwencloud) (25) | [radixark](#radixark) (1) |
+| [recursive](#recursive) (1) | [reflection](#reflection) (1) | [refuseless](#refuseless) (5) |
+| [rekaai](#rekaai) (2) | [relace](#relace) (2) | [replicate](#replicate) (96) |
+| [resetdata](#resetdata) (5) | [ricursiveai](#ricursiveai) (1) | [sagemaker](#sagemaker) (6) |
+| [sail](#sail) (12) | [sakana](#sakana) (3) | [sambanova](#sambanova) (8) |
+| [sao10k](#sao10k) (1) | [sarvam](#sarvam) (8) | [scaledown](#scaledown) (6) |
+| [scaleway](#scaleway) (15) | [scx-ai](#scx-ai) (6) | [snowflake](#snowflake) (33) |
+| [stealth](#stealth) (1) | [stepfun](#stepfun) (2) | [strands_decider](#strands_decider) (1) |
+| [streamlake](#streamlake) (26) | [tencent](#tencent) (20) | [tensormesh](#tensormesh) (10) |
+| [text-completion-codestral](#text-completion-codestral) (2) | [text-completion-inception](#text-completion-inception) (1) | [text-completion-openai](#text-completion-openai) (6) |
+| [thedrummer](#thedrummer) (3) | [thinkingmachines](#thinkingmachines) (5) | [tngtech](#tngtech) (1) |
+| [together_ai](#together_ai) (87) | [typesafe](#typesafe) (4) | [upstage](#upstage) (3) |
+| [v0](#v0) (3) | [vercel_ai_gateway](#vercel_ai_gateway) (101) | [vertex_ai](#vertex_ai) (60) |
+| [vertex_ai-ai21_models](#vertex_ai-ai21_models) (5) | [vertex_ai-anthropic_models](#vertex_ai-anthropic_models) (40) | [vertex_ai-deepseek_models](#vertex_ai-deepseek_models) (5) |
+| [vertex_ai-embedding-models](#vertex_ai-embedding-models) (10) | [vertex_ai-language-models](#vertex_ai-language-models) (32) | [vertex_ai-llama_models](#vertex_ai-llama_models) (12) |
+| [vertex_ai-minimax_models](#vertex_ai-minimax_models) (1) | [vertex_ai-mistral_models](#vertex_ai-mistral_models) (15) | [vertex_ai-moonshot_models](#vertex_ai-moonshot_models) (1) |
+| [vertex_ai-openai_models](#vertex_ai-openai_models) (3) | [vertex_ai-qwen_models](#vertex_ai-qwen_models) (4) | [vertex_ai-text-models](#vertex_ai-text-models) (2) |
+| [vertex_ai-zai_models](#vertex_ai-zai_models) (3) | [vispark](#vispark) (3) | [volcengine](#volcengine) (12) |
+| [voyage](#voyage) (31) | [wally](#wally) (10) | [wandb](#wandb) (34) |
+| [watsonx](#watsonx) (30) | [writer](#writer) (1) | [xai](#xai) (55) |
+| [xiaomi](#xiaomi) (4) | [xiaomi_mimo](#xiaomi_mimo) (2) | [zai](#zai) (41) |
+| [zerogpu](#zerogpu) (13) | [~recursive](#recursive) (1) |  |
 
 </details>
 
@@ -234,7 +233,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | Model | Input | Output | Cached input | Context |
 | --- | ---: | ---: | ---: | ---: |
 | amazon ergo | $1.00 | $3.00 | $0.03 | 1.05M |
-| nova 2 lite | $0.30 | $2.50 | — | 1M |
+| nova 2 lite | $0.33 | $2.75 | — | 1M |
 | nova lite 1.0 | $0.06 | $0.24 | — | 300K |
 | nova micro 1.0 | $0.04 | $0.14 | — | 128K |
 | nova premier 1.0 | $2.50 | $12.50 | $0.62 | 1M |
@@ -248,12 +247,6 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | nova-micro-v1 | $0.04 | $0.14 | — | 128K |
 | nova-premier-v1 | $2.50 | $12.50 | — | 1M |
 | nova-pro-v1 | $0.80 | $3.20 | — | 300K |
-
-## anthracite-org
-
-| Model | Input | Output | Cached input | Context |
-| --- | ---: | ---: | ---: | ---: |
-| magnum v4 72b | $2.50 | $5.00 | $2.50 | 32.77K |
 
 ## anthropic
 
@@ -1624,7 +1617,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | --- | ---: | ---: | ---: | ---: |
 | deepseek flash latest | $0.02 | $0.20 | $0.001 | 1.05M |
 | deepseek flash latest (tee) | $0.30 | $1.20 | $0.006 | 1.05M |
-| deepseek pro latest | $0.22 | $4.40 | $0.22 | 1.05M |
+| deepseek pro latest | $0.13 | $4.40 | $0.13 | 1.05M |
 | deepseek v3 0324 | $0.25 | $1.00 | — | 163.84K |
 | deepseek v3.1 | $0.25 | $0.95 | $0.13 | 163.84K |
 | deepseek v3.1 terminus | $0.27 | $1.00 | — | 163.84K |
@@ -1632,7 +1625,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | deepseek v4 flash 0731 | $0.05 | $0.27 | $0.04 | 1.05M |
 | deepseek v4 flash 0731 (batch) | $0.05 | $0.14 | $0.01 | 1.05M |
 | deepseek v4 flash latest | $0.05 | $0.27 | $0.04 | 1.05M |
-| deepseek v4 pro 0813 | $0.22 | $4.40 | $0.22 | 1.05M |
+| deepseek v4 pro 0813 | $0.13 | $4.40 | $0.13 | 1.05M |
 | deepseek v4.1 flash | $0.05 | $0.48 | $0.02 | 1.05M |
 | deepseek v4.1 flash 1017 | $0.02 | $0.20 | $0.001 | 1.05M |
 | deepseek v4.1 flash 1017 (batch) | $0.04 | $0.15 | $0.0029 | 1.05M |
@@ -2435,7 +2428,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | gemma 3 4b | $0.05 | $0.10 | — | 131.07K |
 | gemma 3 12b | $0.05 | $0.15 | — | 131.07K |
 | gemma 3 27b | $0.08 | $0.45 | $0.04 | 131.07K |
-| gemma 4 26b a4b | $0.09 | $0.30 | $0.05 | 262.14K |
+| gemma 4 26b a4b | $0.07 | $0.22 | $0.04 | 262.14K |
 | gemma 4 26b a4b  (free) | $0.00 | $0.00 | — | 262.14K |
 | gemma 4 31b | $0.20 | $0.40 | — | 262.14K |
 | gemma 4 31b (free) | $0.00 | $0.00 | — | 262.14K |
@@ -2468,9 +2461,9 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 
 | Model | Input | Output | Cached input | Context |
 | --- | ---: | ---: | ---: | ---: |
-| gpt-oss-20b | $0.08 | $0.30 | $0.04 | 131.07K |
+| gpt-oss-20b | $0.17 | $0.36 | $0.09 | 131.07K |
 | gpt-oss-120b | $0.33 | $0.71 | $0.16 | 131.07K |
-| gpt-oss-safeguard-20b | $0.08 | $0.30 | $0.04 | 131.07K |
+| gpt-oss-safeguard-20b | $0.17 | $0.36 | $0.09 | 131.07K |
 | llama-prompt-guard-2-22m | $0.03 | $0.03 | — | 512 |
 | llama-prompt-guard-2-86m | $0.04 | $0.04 | — | 512 |
 | qwen3.8-27b | $0.80 | $4.00 | — | 131.07K |
@@ -2479,7 +2472,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 
 | Model | Input | Output | Cached input | Context |
 | --- | ---: | ---: | ---: | ---: |
-| mythomax 13b | $0.30 | $0.50 | $0.20 | 8.19K |
+| mythomax 13b | $0.08 | $0.11 | — | 4.1K |
 
 ## hostinger_router
 
@@ -2800,12 +2793,6 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | qwen3.8-27b | $0.40 | $2.40 | $0.10 | 262.14K |
 | qwen3.8-27b-instant | $0.40 | $2.40 | $0.10 | 262.14K |
 
-## mancer
-
-| Model | Input | Output | Cached input | Context |
-| --- | ---: | ---: | ---: | ---: |
-| weaver (alpha) | $0.30 | $0.50 | $0.30 | 8K |
-
 ## meta
 
 | Model | Input | Output | Cached input | Context |
@@ -2955,9 +2942,9 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | Model | Input | Output | Cached input | Context |
 | --- | ---: | ---: | ---: | ---: |
 | kimi k2.5 | $0.50 | $2.50 | $0.15 | 262.14K |
-| kimi k2.6 | $0.65 | $3.41 | $0.15 | 262.14K |
+| kimi k2.6 | $0.95 | $4.00 | $0.16 | 262.14K |
 | kimi k2.7 code | $0.63 | $3.50 | $0.15 | 262.14K |
-| kimi k3 | $0.19 | $16.00 | $0.18 | 1.05M |
+| kimi k3 | $0.19 | $15.90 | $0.18 | 1.05M |
 | kimi k3 (batch) | $2.28 | $11.40 | $0.23 | 1.05M |
 | kimi k3.1 pro | $0.25 | $8.80 | $0.18 | 1.05M |
 | kimi k3.1 pro (batch) | $0.37 | $5.58 | $0.10 | 1.05M |
@@ -3548,7 +3535,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | gpt-image-2.6-sunburst | $5.00 | — | $1.25 | — |
 | gpt-oss-20b | $0.17 | $0.36 | $0.09 | 131.07K |
 | gpt-oss-20b (batch) | $0.02 | $0.11 | — | 131.07K |
-| gpt-oss-120b | $0.03 | $0.19 | $0.03 | 131.07K |
+| gpt-oss-120b | $0.09 | $0.36 | — | 131.07K |
 | gpt-oss-120b (batch) | $0.03 | $0.14 | — | 131.07K |
 | gpt-oss-safeguard-20b | $0.17 | $0.36 | $0.09 | 131.07K |
 | gpt-realtime | $4.00 | $16.00 | $0.40 | 32K |
@@ -3919,7 +3906,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | qwen3.5-122b-a10b | $0.26 | $2.08 | — | 262.14K |
 | qwen3.5-flash | $0.06 | $0.26 | — | 1M |
 | qwen3.6 27b | $0.25 | $2.00 | $0.02 | 262.14K |
-| qwen3.6 35b a3b | $0.12 | $0.90 | $0.11 | 262.14K |
+| qwen3.6 35b a3b | $0.10 | $0.76 | $0.09 | 262.14K |
 | qwen3.6 flash | $0.19 | $1.12 | — | 1M |
 | qwen3.6 plus | $0.32 | $1.95 | — | 1M |
 | qwen3.7 flash | $0.03 | $0.13 | $0.006 | 1M |
@@ -4307,6 +4294,12 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | snowflake-arctic-embed-m-v2.0 | $0.07 | $0.00 | — | 8.19K |
 | snowflake-llama-3.3-70b | $0.72 | $0.72 | — | 128K |
 
+## stealth
+
+| Model | Input | Output | Cached input | Context |
+| --- | ---: | ---: | ---: | ---: |
+| tinsel alpha | $0.00 | $0.00 | — | 1.05M |
+
 ## stepfun
 
 | Model | Input | Output | Cached input | Context |
@@ -4540,12 +4533,6 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | jev-latest | $0.04 | $0.00 | — | 65.54K |
 | jev-preview | $0.04 | $0.00 | — | 65.54K |
 
-## undi95
-
-| Model | Input | Output | Cached input | Context |
-| --- | ---: | ---: | ---: | ---: |
-| remm slerp 13b | $0.30 | $0.50 | $0.20 | 6.14K |
-
 ## upstage
 
 | Model | Input | Output | Cached input | Context |
@@ -4687,7 +4674,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | gemini-3.1-pro-preview-customtools | $2.00 | $12.00 | $0.20 | 1.05M |
 | gemini-3.5-flash | $1.50 | $9.00 | $0.15 | 1.05M |
 | gemini-3.5-live-translate-preview | $3.50 | $21.00 | — | — |
-| gemini-3.5-transcribe | — | $12.00 | — | — |
+| gemini-3.5-transcribe | $2.00 | $12.00 | — | — |
 | gemini-3.5-transcribe-live | — | $21.00 | — | — |
 | gemini-3.5-transcribe-live-preview | $3.50 | $21.00 | — | — |
 | gemini-3.5-transcribe-preview | $2.00 | $12.00 | — | — |
