@@ -4,8 +4,8 @@ Daily-updated AI model API prices across OpenAI, Anthropic, Google Gemini, DeepS
 
 **AI model API pricing** for LLMs, reasoning models, and other hosted AI models. Compare input, output, and cached-token costs across providers, with free machine-readable **JSON and CSV** downloads. This catalog is generated automatically from the latest collected pricing data.
 
-**4,293 model offerings** · **167 providers** · **2,699 distinct model names**  
-**Prices:** USD per 1 million tokens · **Catalog generated:** 2026-12-05 15:35 UTC
+**4,287 model offerings** · **167 providers** · **2,693 distinct model names**  
+**Prices:** USD per 1 million tokens · **Catalog generated:** 2026-12-06 15:37 UTC
 
 [**Download JSON**](prices.json) · [**Download CSV**](prices.csv) · [**Browse providers**](#providers)
 
@@ -53,12 +53,12 @@ Browse the complete pricing tables for **167 providers**. Provider names are nor
 | [lemonade](#lemonade) (5) | [libertai](#libertai) (12) | [liquid](#liquid) (3) |
 | [llamagate](#llamagate) (16) | [lyceum](#lyceum) (14) | [meta](#meta) (12) |
 | [meta-llama](#meta-llama) (7) | [microsoft](#microsoft) (1) | [microsoft_365_copilot](#microsoft_365_copilot) (1) |
-| [minimax](#minimax) (12) | [mistral](#mistral) (81) | [moonshotai](#moonshotai) (22) |
+| [minimax](#minimax) (12) | [mistral](#mistral) (76) | [moonshotai](#moonshotai) (22) |
 | [morph](#morph) (12) | [motif-technologies](#motif-technologies) (1) | [nace](#nace) (6) |
 | [nebius](#nebius) (69) | [nlp_cloud](#nlp_cloud) (2) | [nousresearch](#nousresearch) (1) |
 | [novita](#novita) (134) | [nscale](#nscale) (14) | [nvidia](#nvidia) (9) |
 | [nvidia_nim](#nvidia_nim) (2) | [oci](#oci) (50) | [ollama](#ollama) (29) |
-| [openai](#openai) (214) | [opencode_go](#opencode_go) (30) | [openinfer](#openinfer) (3) |
+| [openai](#openai) (213) | [opencode_go](#opencode_go) (30) | [openinfer](#openinfer) (3) |
 | [openrouter](#openrouter) (22) | [ovhcloud](#ovhcloud) (15) | [parallel_ai](#parallel_ai) (1) |
 | [particle-ai](#particle-ai) (2) | [perceptron](#perceptron) (2) | [perplexity](#perplexity) (97) |
 | [perplexity_orchestrator](#perplexity_orchestrator) (49) | [pinstripes](#pinstripes) (6) | [prism](#prism) (2) |
@@ -1622,7 +1622,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | deepseek v3.1 | $0.25 | $0.95 | $0.13 | 163.84K |
 | deepseek v3.1 terminus | $0.27 | $1.00 | — | 163.84K |
 | deepseek v3.2 exp | $0.27 | $0.41 | — | 163.84K |
-| deepseek v4 flash 0731 | $0.05 | $0.27 | $0.04 | 1.05M |
+| deepseek v4 flash 0731 | $0.06 | $0.18 | $0.02 | 1.05M |
 | deepseek v4 flash 0731 (batch) | $0.05 | $0.14 | $0.01 | 1.05M |
 | deepseek v4 flash latest | $0.05 | $0.27 | $0.04 | 1.05M |
 | deepseek v4 pro 0813 | $0.13 | $4.40 | $0.13 | 1.05M |
@@ -2863,7 +2863,6 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | codestral-latest | $0.30 | $0.90 | $0.03 | 128K |
 | codestral-mamba-latest | $0.25 | $0.25 | $0.02 | 256K |
 | deepseek-v4-1-flash-1017 | $0.30 | $1.20 | $0.007 | 1.05M |
-| devstral 2 2512 | $0.40 | $2.00 | $0.04 | 262.14K |
 | devstral-latest | $0.40 | $2.00 | $0.04 | 256K |
 | devstral-medium-latest | $0.40 | $2.00 | $0.04 | 256K |
 | devstral-small-latest | $0.10 | $0.30 | $0.01 | 256K |
@@ -2886,11 +2885,9 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | ministral-8b-latest | $0.15 | $0.15 | $0.02 | 262.14K |
 | ministral-14b-2512 | $0.20 | $0.20 | $0.02 | 262.14K |
 | ministral-14b-latest | $0.20 | $0.20 | $0.02 | 262.14K |
-| mistral large | $2.00 | $6.00 | $0.20 | 128K |
 | mistral large 3 2512 | $0.50 | $1.50 | $0.05 | 262.14K |
 | mistral large 3 2512 (batch) | $0.25 | $0.75 | $0.02 | 262.14K |
 | mistral large 4 | $0.70 | $2.10 | $0.07 | 1.05M |
-| mistral large 2407 | $2.00 | $6.00 | $0.20 | 131.07K |
 | mistral medium 3.5 | $1.50 | $7.50 | — | 262.14K |
 | mistral medium 3.5 (batch) | $0.75 | $3.75 | — | 262.14K |
 | mistral nemo | $0.03 | $0.03 | — | 131.07K |
@@ -2922,11 +2919,9 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | mistral-vibe-cli-fast | $0.15 | $0.60 | $0.02 | 262.14K |
 | mistral-vibe-cli-latest | $1.50 | $7.50 | $0.15 | 262.14K |
 | mistral-vibe-cli-with-tools | $1.50 | $7.50 | $0.15 | 262.14K |
-| mixtral 8x22b instruct | $2.00 | $6.00 | $0.20 | 65.54K |
 | open-mistral-nemo | $0.30 | $0.30 | $0.03 | 128K |
 | pixtral large 2502 | $2.00 | $6.00 | — | 128K |
 | pixtral-large-latest | $2.00 | $6.00 | $0.20 | 128K |
-| saba | $0.20 | $0.60 | $0.02 | 32.77K |
 | voxtral small 24b 2507 | $0.10 | $0.30 | $0.01 | 32.77K |
 | voxtral-small-2507 | $0.10 | $0.30 | $0.01 | 32.77K |
 | voxtral-small-latest | $0.10 | $0.30 | $0.01 | 32.77K |
@@ -2946,7 +2941,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | kimi k2.7 code | $0.63 | $3.50 | $0.15 | 262.14K |
 | kimi k3 | $0.19 | $15.90 | $0.18 | 1.05M |
 | kimi k3 (batch) | $2.28 | $11.40 | $0.23 | 1.05M |
-| kimi k3.1 pro | $0.25 | $8.80 | $0.18 | 1.05M |
+| kimi k3.1 pro | $0.25 | $8.10 | $0.18 | 1.05M |
 | kimi k3.1 pro (batch) | $0.37 | $5.58 | $0.10 | 1.05M |
 | kimi latest | $0.15 | $12.29 | $0.14 | 1.05M |
 | kimi pro latest | $0.24 | $8.15 | $0.20 | 1.05M |
@@ -3381,7 +3376,6 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | gpt mini latest | $0.75 | $4.50 | $0.08 | 400K |
 | gpt sol latest | $2.00 | $10.00 | $0.10 | 1.05M |
 | gpt terra latest | $1.00 | $5.00 | $0.05 | 1.05M |
-| gpt-3.5 turbo (older v0613) | $1.00 | $2.00 | — | 4.09K |
 | gpt-3.5-turbo | $0.50 | $1.50 | — | 16.39K |
 | gpt-3.5-turbo-16k | $3.00 | $4.00 | — | 16.39K |
 | gpt-3.5-turbo-0125 | $0.50 | $1.50 | — | 16.39K |
@@ -3533,7 +3527,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | gpt-image-2.5-sunburst-2026-09-08 | $5.00 | — | $1.25 | — |
 | gpt-image-2.6-flare | $5.00 | — | $1.25 | — |
 | gpt-image-2.6-sunburst | $5.00 | — | $1.25 | — |
-| gpt-oss-20b | $0.17 | $0.36 | $0.09 | 131.07K |
+| gpt-oss-20b | $0.03 | $0.13 | $0.03 | 131.07K |
 | gpt-oss-20b (batch) | $0.02 | $0.11 | — | 131.07K |
 | gpt-oss-120b | $0.09 | $0.36 | — | 131.07K |
 | gpt-oss-120b (batch) | $0.03 | $0.14 | — | 131.07K |
@@ -3906,7 +3900,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | qwen3.5-122b-a10b | $0.26 | $2.08 | — | 262.14K |
 | qwen3.5-flash | $0.06 | $0.26 | — | 1M |
 | qwen3.6 27b | $0.25 | $2.00 | $0.02 | 262.14K |
-| qwen3.6 35b a3b | $0.10 | $0.76 | $0.09 | 262.14K |
+| qwen3.6 35b a3b | $0.12 | $0.90 | $0.11 | 262.14K |
 | qwen3.6 flash | $0.19 | $1.12 | — | 1M |
 | qwen3.6 plus | $0.32 | $1.95 | — | 1M |
 | qwen3.7 flash | $0.03 | $0.13 | $0.006 | 1M |
