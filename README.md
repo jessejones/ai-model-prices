@@ -5,7 +5,7 @@ Daily-updated AI model API prices across OpenAI, Anthropic, Google Gemini, DeepS
 **AI model API pricing** for LLMs, reasoning models, and other hosted AI models. Compare input, output, and cached-token costs across providers, with free machine-readable **JSON and CSV** downloads. This catalog is generated automatically from the latest collected pricing data.
 
 **4,382 model offerings** · **166 providers** · **2,740 distinct model names**  
-**Prices:** USD per 1 million tokens · **Catalog generated:** 2026-12-12 22:07 UTC
+**Prices:** USD per 1 million tokens · **Catalog generated:** 2026-12-13 21:30 UTC
 
 [**Download JSON**](prices.json) · [**Download CSV**](prices.csv) · [**Browse providers**](#providers)
 
@@ -1642,7 +1642,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | deepseek v4 flash 0731 (batch) | $0.05 | $0.14 | $0.01 | 1.05M |
 | deepseek v4 flash latest | $0.05 | $0.27 | $0.04 | 1.05M |
 | deepseek v4 pro 0813 | $0.55 | $2.00 | $0.30 | 1.05M |
-| deepseek v4.1 flash | $0.15 | $0.20 | $0.02 | 1.05M |
+| deepseek v4.1 flash | $0.14 | $0.42 | $0.0042 | 1.05M |
 | deepseek v4.1 flash 1017 | $0.03 | $0.26 | $0.0013 | 1.05M |
 | deepseek v4.1 flash 1017 (batch) | $0.04 | $0.15 | $0.0029 | 1.05M |
 | deepseek v4.1 flash 1017 (tee) | $0.30 | $1.20 | $0.006 | 1.05M |
@@ -2852,7 +2852,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | --- | ---: | ---: | ---: | ---: |
 | muse ember | $0.10 | $0.50 | $0.004 | 1.05M |
 | muse ember 1.1 (free) | $0.00 | $0.00 | — | 1.05M |
-| muse glimmer 30b | $0.30 | $1.20 | $0.04 | 131.07K |
+| muse glimmer 30b | $0.13 | $0.90 | $0.02 | 131.07K |
 | muse glimmer 30b (batch) | $0.24 | $0.96 | $0.03 | 131.07K |
 | muse spark open | $1.25 | $4.25 | $0.15 | 1.05M |
 | muse wonder | $4.00 | $20.00 | $0.20 | 1.05M |
@@ -2999,7 +2999,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | kimi k3.1 pro | $0.25 | $8.10 | $0.18 | 1.05M |
 | kimi k3.1 pro (batch) | $0.37 | $5.58 | $0.10 | 1.05M |
 | kimi latest | $0.19 | $15.90 | $0.18 | 1.05M |
-| kimi pro latest | $0.24 | $8.15 | $0.20 | 1.05M |
+| kimi pro latest | $0.25 | $8.10 | $0.18 | 1.05M |
 | kimi-k2.5 | $0.60 | $3.00 | $0.10 | 262.14K |
 | kimi-k2.6 | $0.95 | $4.00 | $0.16 | 262.14K |
 | kimi-k2.7-code | $0.95 | $4.00 | $0.19 | 262.14K |
@@ -3302,7 +3302,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | nemotron 3 super | $0.08 | $0.40 | — | 262.14K |
 | nemotron 3 ultra | $0.30 | $1.20 | $0.06 | 262.14K |
 | nemotron 3 ultra (free) | $0.00 | $0.00 | — | 1M |
-| nemotron 3.5 lightning | $0.05 | $0.16 | $0.01 | 1.05M |
+| nemotron 3.5 lightning | $0.02 | $0.09 | $0.005 | 1.05M |
 | nemotron 3.5 lightning (free) | $0.00 | $0.00 | — | 1M |
 | nemotron 3.5 super vl | $0.15 | $0.47 | $0.02 | 1.05M |
 | nemotron 3.5 super vl (free) | $0.00 | $0.00 | — | 1M |
@@ -3944,8 +3944,8 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | qwen3 next 80b a3b instruct | $0.09 | $1.10 | — | 262.14K |
 | qwen3 vl 8b instruct | $0.25 | $0.75 | $0.12 | 262.14K |
 | qwen3 vl 30b a3b instruct | $0.15 | $0.60 | — | 262.14K |
-| qwen3 vl 235b a22b instruct | $0.21 | $1.90 | $0.10 | 262.14K |
-| qwen3.5 397b a17b | $0.45 | $3.00 | $0.22 | 262.14K |
+| qwen3 vl 235b a22b instruct | $0.20 | $0.88 | $0.11 | 262.14K |
+| qwen3.5 397b a17b | $0.60 | $3.60 | $0.12 | 262.14K |
 | qwen3.5 plus 2026-02-15 | $0.26 | $1.56 | — | 1M |
 | qwen3.5 plus 2026-04-20 | $0.30 | $1.80 | — | 1M |
 | qwen3.5-9b | $0.08 | $0.12 | $0.08 | 262.14K |
@@ -3964,7 +3964,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | qwen3.7 plus | $0.22 | $0.88 | $0.04 | 1M |
 | qwen3.7 plus (batch) | $0.23 | $0.92 | — | 262.14K |
 | qwen3.8 2.4t a95b | $2.00 | $6.00 | $0.25 | 1M |
-| qwen3.8 27b | $0.06 | $1.96 | $0.06 | 1.02M |
+| qwen3.8 27b | $0.04 | $1.35 | $0.02 | 1.02M |
 | qwen3.8 27b (batch) | $0.16 | $2.00 | $0.04 | 262.14K |
 | qwen3.8 27b (tee) | $0.06 | $1.25 | $0.02 | 262.14K |
 | qwen3.8 flash | $0.15 | $0.47 | $0.02 | 1M |
@@ -5259,13 +5259,13 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | z.ai: glm 4.5v | $0.60 | $1.80 | $0.11 | 65.54K |
 | z.ai: glm 4.6 | $0.50 | $2.00 | $0.10 | 202.75K |
 | z.ai: glm 4.6v | $0.30 | $0.90 | $0.05 | 131.07K |
-| z.ai: glm 4.7 | $0.40 | $1.75 | $0.08 | 202.75K |
+| z.ai: glm 4.7 | $0.60 | $2.20 | $0.11 | 202.75K |
 | z.ai: glm 4.7 flash | $0.06 | $0.40 | — | 131.07K |
 | z.ai: glm 5 | $1.00 | $3.20 | $0.20 | 204.8K |
 | z.ai: glm 5 turbo | $1.20 | $4.00 | $0.24 | 202.75K |
 | z.ai: glm 5.1 | $0.94 | $2.95 | $0.17 | 204.8K |
 | z.ai: glm 5.1 (tee) | $0.94 | $2.95 | $0.17 | 202.75K |
-| z.ai: glm 5.2 | $0.007 | $5.80 | $0.006 | 1.05M |
+| z.ai: glm 5.2 | $0.62 | $2.42 | $0.14 | 1.05M |
 | z.ai: glm 5.3 | $0.07 | $1.40 | $0.07 | 1.05M |
 | z.ai: glm 5.3 (batch) | $0.28 | $1.25 | $0.06 | 1.05M |
 | z.ai: glm 5.3 flash | $0.07 | $0.24 | $0.02 | 1.05M |
