@@ -4,8 +4,8 @@ Daily-updated AI model API prices across OpenAI, Anthropic, Google Gemini, DeepS
 
 **AI model API pricing** for LLMs, reasoning models, and other hosted AI models. Compare input, output, and cached-token costs across providers, with free machine-readable **JSON and CSV** downloads. This catalog is generated automatically from the latest collected pricing data.
 
-**4,757 model offerings** · **178 providers** · **2,889 distinct model names**  
-**Prices:** USD per 1 million tokens · **Catalog generated:** 2026-12-28 16:34 UTC
+**4,760 model offerings** · **178 providers** · **2,891 distinct model names**  
+**Prices:** USD per 1 million tokens · **Catalog generated:** 2026-12-29 14:58 UTC
 
 [**Download JSON**](prices.json) · [**Download CSV**](prices.csv) · [**Browse providers**](#providers)
 
@@ -41,7 +41,7 @@ Browse the complete pricing tables for **178 providers**. Provider names are nor
 | [cognition](#cognition) (3) | [cognitivecomputations](#cognitivecomputations) (1) | [cohere](#cohere) (31) |
 | [coralbricks](#coralbricks) (6) | [coreweave](#coreweave) (26) | [crusoe](#crusoe) (17) |
 | [cysuo](#cysuo) (9) | [darkbloom](#darkbloom) (2) | [dashscope](#dashscope) (39) |
-| [databricks](#databricks) (106) | [deepinfra](#deepinfra) (140) | [deepseek](#deepseek) (31) |
+| [databricks](#databricks) (108) | [deepinfra](#deepinfra) (140) | [deepseek](#deepseek) (31) |
 | [eevo](#eevo) (5) | [elorian](#elorian) (1) | [empiriolabs](#empiriolabs) (108) |
 | [eu_jev](#eu_jev) (2) | [fal_ai](#fal_ai) (6) | [fireworks_ai](#fireworks_ai) (359) |
 | [fireworks_ai-embedding-models](#fireworks_ai-embedding-models) (7) | [friendliai](#friendliai) (6) | [gemini](#gemini) (80) |
@@ -85,7 +85,7 @@ Browse the complete pricing tables for **178 providers**. Provider names are nor
 | [vertex_ai-mistral_models](#vertex_ai-mistral_models) (15) | [vertex_ai-moonshot_models](#vertex_ai-moonshot_models) (1) | [vertex_ai-openai_models](#vertex_ai-openai_models) (3) |
 | [vertex_ai-qwen_models](#vertex_ai-qwen_models) (4) | [vertex_ai-text-models](#vertex_ai-text-models) (2) | [vertex_ai-zai_models](#vertex_ai-zai_models) (3) |
 | [vispark](#vispark) (3) | [volcengine](#volcengine) (12) | [voyage](#voyage) (31) |
-| [wally](#wally) (10) | [wandb](#wandb) (36) | [watsonx](#watsonx) (30) |
+| [wally](#wally) (10) | [wandb](#wandb) (37) | [watsonx](#watsonx) (30) |
 | [writer](#writer) (1) | [xai](#xai) (55) | [xiaomi](#xiaomi) (4) |
 | [xiaomi_mimo](#xiaomi_mimo) (2) | [zai](#zai) (44) | [zerogpu](#zerogpu) (13) |
 | [~recursive](#recursive) (1) |  |  |
@@ -1336,7 +1336,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 
 | Model | Input | Output | Cached input | Context |
 | --- | ---: | ---: | ---: | ---: |
-| venice: uncensored | $0.20 | $0.90 | — | 128K |
+| venice: uncensored | $0.10 | $0.45 | — | 128K |
 
 ## cohere
 
@@ -1601,7 +1601,9 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | databricks-qwen35-122b-a10b | $0.22 | $2.20 | $0.22 | 262.14K |
 | databricks-typesafeai-jev-1-14-0 | $0.04 | $0.00 | $0.04 | — |
 | system.ai.amazon-ergo-1-0 | $0.00 | $0.00 | $0.00 | 868.93K |
+| system.ai.claude-fable-5-1-pre-efs-zdr | $10.00 | $50.00 | $0.25 | 1M |
 | system.ai.claude-fable-5-2 | $8.00 | $40.00 | $0.20 | 1M |
+| system.ai.claude-fable-5-2-pre-efs-zdr | $8.00 | $40.00 | $0.20 | 1M |
 | system.ai.claude-opus-5-6 | $4.00 | $20.00 | $0.20 | 1M |
 | system.ai.claude-sonnet-5-6 | $2.00 | $10.00 | $0.10 | 1M |
 | system.ai.gemini-4-carbon | $5.00 | $25.00 | $0.25 | 1.05M |
@@ -1763,7 +1765,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 
 | Model | Input | Output | Cached input | Context |
 | --- | ---: | ---: | ---: | ---: |
-| deepseek flash latest | $0.02 | $0.10 | $0.02 | 1.05M |
+| deepseek flash latest | $0.02 | $0.06 | $0.0003 | 1.05M |
 | deepseek flash latest (tee) | $0.21 | $1.10 | $0.0021 | 1.05M |
 | deepseek pro latest | $1.32 | $3.96 | $0.04 | 1.05M |
 | deepseek v3 0324 | $0.25 | $1.00 | — | 163.84K |
@@ -1779,8 +1781,8 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | deepseek v4.1 flash 1017 | $0.04 | $0.30 | $0.01 | 1.05M |
 | deepseek v4.1 flash 1017 (batch) | $0.04 | $0.15 | $0.0029 | 1.05M |
 | deepseek v4.1 flash 1017 (tee) | $0.30 | $1.20 | $0.006 | 1.05M |
-| deepseek v4.1 flash 1214 | $0.02 | $0.10 | $0.02 | 1.05M |
-| deepseek v4.1 flash 1214 (batch) | $0.02 | $0.14 | $0.001 | 1.05M |
+| deepseek v4.1 flash 1214 | $0.02 | $0.06 | $0.0003 | 1.05M |
+| deepseek v4.1 flash 1214 (batch) | $0.04 | $0.14 | $0.002 | 1.05M |
 | deepseek v4.1 flash 1214 (tee) | $0.21 | $1.10 | $0.0021 | 1.05M |
 | deepseek v4.1 flash (batch) | $0.05 | $0.15 | $0.004 | 1.05M |
 | deepseek-chat | $0.28 | $0.42 | $0.03 | 131.07K |
@@ -2651,7 +2653,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | gemma 4 26b a4b | $0.08 | $0.22 | $0.04 | 262.14K |
 | gemma 4 26b a4b  (free) | $0.00 | $0.00 | — | 262.14K |
 | gemma 4 26b a4b  (tee) | $0.03 | $0.12 | $0.00864 | 262.14K |
-| gemma 4 31b | $0.08 | $0.13 | $0.04 | 262.14K |
+| gemma 4 31b | $0.08 | $0.14 | $0.04 | 262.14K |
 | gemma 4 31b (free) | $0.00 | $0.00 | — | 262.14K |
 | gemma 4 31b (tee) | $0.10 | $0.29 | $0.06 | 262.14K |
 | lyria 3 clip preview | $0.00 | $0.00 | — | 1.05M |
@@ -4331,8 +4333,8 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | qwen3 30b a3b instruct 2507 | $0.09 | $0.30 | — | 262.14K |
 | qwen3 30b a3b instruct 2507 (tee) | $0.10 | $0.32 | $0.05 | 262.14K |
 | qwen3 32b | $0.08 | $0.28 | — | 131.07K |
-| qwen3 235b a22b instruct 2507 | $0.14 | $0.80 | $0.05 | 262.14K |
-| qwen3 coder 30b a3b instruct | $0.15 | $0.60 | — | 262.14K |
+| qwen3 235b a22b instruct 2507 | $0.09 | $0.55 | — | 262.14K |
+| qwen3 coder 30b a3b instruct | $0.07 | $0.28 | — | 262.14K |
 | qwen3 coder 480b a35b | $0.30 | $1.00 | $0.10 | 262.14K |
 | qwen3 coder flash | $0.20 | $0.98 | $0.04 | 1M |
 | qwen3 coder next | $0.12 | $0.80 | $0.07 | 262.14K |
@@ -4923,7 +4925,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | thinking machines: inkling | $1.20 | $5.00 | $0.27 | 1.05M |
 | thinking machines: inkling 2 mini | $0.02 | $0.10 | $0.01 | 1.05M |
 | thinking machines: inkling 2 mini (tee) | $0.06 | $0.24 | $0.03 | 262.14K |
-| thinking machines: inkling 2 small | $0.15 | $0.50 | $0.03 | 1.05M |
+| thinking machines: inkling 2 small | $0.19 | $1.50 | — | 1.05M |
 | thinking machines: inkling 2 small (tee) | $0.30 | $1.00 | $0.03 | 524.29K |
 | thinking machines: inkling small (batch) | $0.36 | $0.96 | $0.08 | 524.29K |
 
@@ -5534,6 +5536,7 @@ Sorted alphabetically by provider and model. **Input**, **Output**, and **Cached
 | gpt-oss-120b | $0.03 | $0.17 | $0.03 | 131.07K |
 | granite-4.1-8b | $0.05 | $0.10 | — | 131K |
 | granite-4.2-8b | $0.06 | $0.15 | $0.02 | 131.07K |
+| inkling-2-small | $0.30 | $1.00 | $0.03 | 1.05M |
 | kimi-k2.5 | $0.60 | $3.00 | $0.10 | 262.14K |
 | kimi-k2.6 | $0.65 | $3.41 | $0.15 | 262.14K |
 | kimi-k2.7-code | $0.60 | $3.00 | $0.12 | 262.14K |
